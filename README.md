@@ -72,7 +72,3 @@ Número de execuções que chegaram ao objetivo. Os cenários foram construídos
 - Durante a perturbação, o campo é ignorado. A única proteção é descartar passos que terminariam a menos de 0,05 da superfície de um obstáculo.
 - "Travado" é definido por um critério de estagnação, e não por uma prova de que há um mínimo local.
 - Os tempos foram medidos em Python, em um computador de uso geral.
-
-## Vídeo de demonstração
-
-Link: _(adicionar)_
